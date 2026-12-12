@@ -1,0 +1,15 @@
+{
+  "name": "phu-quoc-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js src/main.js src/utils/editorialHelpers.js src/map/dataLoader.js src/map/geoRenderer.js src/map/mapController.js src/ui/tooltip.js src/ui/leftFilterRail.js src/ui/bottomControlBar.js src/ui/projectPreview.js src/ui/models/blueprintUtils.js src/ui/models/airportBlueprintCanvas.js src/ui/models/transportBlueprints.js src/ui/models/venueHospitalityBlueprints.js src/ui/models/rixosBlueprintCanvas.js src/ui/models/infraWaterBlueprints.js src/ui/models/duongDong2BlueprintCanvas.js src/ui/spatialModels.js src/ui/projectDossier.js && node -e \"const fs=require('fs');const p=JSON.parse(fs.readFileSync('data/projects.json','utf8'));const g=JSON.parse(fs.readFileSync('data/projects.geojson','utf8'));if(!Array.isArray(p.projects)||!Array.isArray(g.features)||p.projects.length!==11||p.projects.length!==g.features.length)throw new Error('Data count mismatch');\"",
+    "lint": "node --check server.js src/main.js src/utils/editorialHelpers.js src/map/dataLoader.js src/map/geoRenderer.js src/map/mapController.js src/ui/tooltip.js src/ui/leftFilterRail.js src/ui/bottomControlBar.js src/ui/projectPreview.js src/ui/models/blueprintUtils.js src/ui/models/airportBlueprintCanvas.js src/ui/models/transportBlueprints.js src/ui/models/venueHospitalityBlueprints.js src/ui/models/rixosBlueprintCanvas.js src/ui/models/infraWaterBlueprints.js src/ui/models/duongDong2BlueprintCanvas.js src/ui/spatialModels.js src/ui/projectDossier.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "title": "Các công trình trọng điểm phục vụ APEC 2027 tại Phú Quốc",
+    "subtitle": "Bản đồ tương tác 11 công trình trọng điểm theo tài liệu tổng hợp dự án APEC 2027 – Phú Quốc",
+    "coordinateSystem": "SVG-2D-Local-PhuQuoc-3287x6791",
+    "overviewBbox": [57, 114, 2953, 6100],
+    "mapDisclaimer": "Sơ đồ minh hoạ, vị trí tương đối theo bản đồ Phú Quốc",
+    "sources": [
+      "Tài liệu: Các công trình trọng điểm phục vụ APEC 2027 – Phú Quốc",
+      "Bản đồ gốc Phú Quốc APEC 2027"
+    ]
+  },
+  "categories": [
+    {
+      "id": "aviation",
+      "name": "Hàng không & Phụ trợ",
+      "color": "#24A4D3",
+      "inkColor": "#ffffff",
+      "icon": "plane"
+    },
+    {
+      "id": "transport",
+      "name": "Hạ tầng giao thông",
+      "color": "#FFCC00",
+      "inkColor": "#111111",
+      "icon": "route"
+    },
+    {
+      "id": "venue",
+      "name": "Tâm điểm APEC",
+      "color": "#E1674C",
+      "inkColor": "#ffffff",
+      "icon": "pavilion"
+    },
+    {
+      "id": "urban-hospitality",
+      "name": "Đô thị & Nghỉ dưỡng",
+      "color": "#98C44C",
+      "inkColor": "#111111",
+      "icon": "building"
+    },
+    {
+      "id": "digital-water",
+      "name": "Hạ tầng số & Nguồn nước",
+      "color": "#42AE85",
+      "inkColor": "#ffffff",
+      "icon": "infrastructure"
+    }
+  ],
+  "projects": [
+    {
+      "id": "pq-airport",
+      "number": 1,
+      "name": "Mở rộng Cảng Hàng không Quốc tế Phú Quốc",
+      "shortName": "Cảng HKQT Phú Quốc",
+      "category": "aviation",
+      "location": "Khu vực Cảng Hàng không Quốc tế Phú Quốc (Dương Tơ)",
+      "locationPrecision": "base-map",
+      "pin": [1915, 3335],
+      "labelAnchor": "end",
+      "legacyLayerClass": "k-air",
+      "keyMetric": { "value": "1.050 ha", "label": "Quy mô cấp ICAO 4E" },
+      "highlights": [
+        { "label": "Quy mô", "value": "Khoảng 1.050 ha (4E)" },
+        { "label": "Công suất GĐ1", "value": "20–24 triệu khách/năm" },
+        { "label": "Thi công", "value": "18 tháng (9/2025–3/2027)" }
+      ],
+      "overview": "Được đầu tư bởi Công ty Cổ phần Cảng Hàng không Mặt Trời (Tập đoàn Sun Group), dự án mở rộng Cảng hàng không quốc tế Phú Quốc có quy mô khoảng 1.050 ha, đạt tiêu chuẩn cấp 4E. Dự án bao gồm hai đường băng dài 3.500 m cùng hơn 120 vị trí đỗ, đáp ứng khả năng khai thác các dòng máy bay thân rộng. Công suất khai thác dự kiến đạt 20–24 triệu hành khách/năm trong giai đoạn 1 đến năm 2030 và hướng tới 50 triệu hành khách/năm vào năm 2050. Công trình tạo điểm nhấn kiến trúc với Nhà ga T2 mang hình tượng Phượng Hoàng lửa và Nhà ga VIP lấy cảm hứng từ Cá đại bàng biển, do kiến trúc sư người Ý Marco Casamonti thiết kế, hướng tới phục vụ các đoàn đại biểu cấp cao tham dự APEC 2027.",
+      "role": "Dự án hướng tới mô hình sân bay thông minh, vận hành theo tiêu chuẩn quốc tế với sự tham gia của Changi Airport Group (Singapore). Các giải pháp được giới thiệu gồm mô hình quản trị TAM, định danh sinh trắc học và hệ thống soi chiếu của Smiths Detection (Đức), nhằm tối ưu quy trình làm thủ tục, nâng cao năng lực khai thác và trải nghiệm hành khách.",
+      "specs": [
+        { "label": "Cấp sân bay", "value": "ICAO 4E, khai thác máy bay thân rộng như Boeing 747, Boeing 787 và Airbus A350" },
+        { "label": "Hạ tầng bay", "value": "2 đường băng dài 3.500 m; hơn 120 vị trí đỗ máy bay" },
+        { "label": "Năng lực khai thác", "value": "20–24 triệu hành khách/năm giai đoạn 1 đến năm 2030; hướng tới 50 triệu hành khách/năm vào năm 2050" },
+        { "label": "Chủ đầu tư", "value": "Công ty Cổ phần Cảng Hàng không Mặt Trời (Tập đoàn Sun Group)" },
+        { "label": "Đơn vị vận hành", "value": "Changi Airport Group / Changi Airports International (theo thông tin dự án)" },
+        { "label": "Thời gian thi công", "value": "18 tháng (9/2025–3/2027)" }
+      ],
+      "bbox": [1495, 3068, 2320, 3580]
+    },
+    {
+      "id": "pq-lrt",
+      "number": 2,
+      "name": "Tàu điện LRT",
+      "shortName": "Tàu điện LRT",
+      "category": "transport",
+      "location": "Kết nối Cảng HKQT Phú Quốc – Trung tâm Hội nghị và Triển lãm APEC",
+      "locationPrecision": "base-map",
+      "pin": [1870, 3860],
+      "labelAnchor": "end",
+      "legacyLayerClass": "k-lrt",
+      "keyMetric": { "value": "Gần 9.000 tỷ", "label": "Tổng vốn BOT · ~18 km" },
+      "highlights": [
+        { "label": "Tổng vốn đầu tư", "value": "Gần 9.000 tỷ đồng" },
+        { "label": "Chiều dài & Ga", "value": "~18 km · 6 nhà ga" },
+        { "label": "Công suất", "value": "> 4.500 khách/giờ" }
+      ],
+      "overview": "Dự án tuyến tàu điện nhẹ LRT do Tập đoàn Sun Group đầu tư theo hình thức BOT, với tổng vốn đầu tư gần 9.000 tỷ đồng. Tuyến tàu kết nối Cảng Hàng không Quốc tế Phú Quốc với Trung tâm Hội nghị và Triển lãm APEC, góp phần hình thành phương thức vận tải công cộng có năng lực chuyên chở lớn, hiện đại và thân thiện với môi trường.",
+      "role": "Khi đưa vào khai thác, tuyến LRT dự kiến có khả năng vận chuyển hơn 4.500 hành khách mỗi giờ, hỗ trợ kết nối sân bay với khu vực tổ chức sự kiện và các khu chức năng dọc tuyến. Dự án được kỳ vọng góp phần giảm áp lực giao thông đường bộ trong thời gian diễn ra APEC 2027, đồng thời tạo nền tảng phát triển giao thông công cộng tại Phú Quốc.",
+      "specs": [
+        { "label": "Nhà đầu tư", "value": "Tập đoàn Sun Group" },
+        { "label": "Hình thức đầu tư", "value": "BOT" },
+        { "label": "Tổng vốn đầu tư", "value": "Gần 9.000 tỷ đồng" },
+        { "label": "Tổng chiều dài", "value": "Khoảng 18 km" },
+        { "label": "Số nhà ga", "value": "6 ga (1 ga ngầm và 5 ga mặt đất)" },
+        { "label": "Công suất vận chuyển", "value": "Dự kiến hơn 4.500 hành khách/giờ" },
+        { "label": "Loại hình vận hành", "value": "Trên cao khoảng 1,3 km; mặt đất khoảng 14,3 km; đi ngầm khoảng 2 km" }
+      ],
+      "bbox": [1550, 3260, 2240, 4960]
+    },
+    {
+      "id": "pq-dt975",
+      "number": 3,
+      "name": "Đường tỉnh ĐT.975 – Kết nối sân bay với Trung tâm APEC",
+      "shortName": "Đường tỉnh ĐT.975",
+      "category": "transport",
+      "location": "Hành lang kết nối Sân bay Phú Quốc – Trung tâm APEC",
+      "locationPrecision": "base-map",
+      "pin": [1980, 4276],
+      "labelAnchor": "start",
+      "legacyLayerClass": "k-dt",
+      "keyMetric": { "value": "10 làn xe", "label": "Lộ giới 62 m · ~2.500 tỷ" },
+      "highlights": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 2.500 tỷ đồng" },
+        { "label": "Mặt cắt", "value": "Lộ giới 62 m · 10 làn xe" },
+        { "label": "Chiều dài", "value": "19,26 km / 17,7 km*" }
+      ],
+      "overview": "Tuyến đường tỉnh ĐT.975 có chiều dài theo hồ sơ giới thiệu khoảng 19,26 km, lộ giới 62 m với quy mô 10 làn xe, kết nối Cảng Hàng không Quốc tế Phú Quốc với khu vực Trung tâm Hội nghị và Triển lãm APEC. Dự án được quy hoạch tích hợp quỹ đất cho tuyến tàu điện nhẹ chạy song song, đồng thời kết nối với Đại lộ APEC – trục đường dẫn vào khu vực tổ chức sự kiện.",
+      "role": "Không chỉ phục vụ nhu cầu đi lại trong thời gian diễn ra APEC 2027, tuyến ĐT.975 còn được kỳ vọng thúc đẩy phát triển các tổ hợp đô thị, du lịch, thương mại và dịch vụ công cộng, góp phần hoàn thiện mạng lưới giao thông và không gian phát triển tại Phú Quốc.",
+      "specs": [
+        { "label": "Đơn vị đầu tư / triển khai", "value": "Tập đoàn Sun Group (theo thông tin trong tài liệu giới thiệu)" },
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 2.500 tỷ đồng" },
+        { "label": "Chiều dài", "value": "Tài liệu ghi hai số liệu: 19,26 km và 17,7 km (cần đối chiếu hồ sơ dự án trước khi công bố)" },
+        { "label": "Lộ giới", "value": "62 m – 10 làn xe; tích hợp quỹ đất tuyến tàu điện nhẹ chạy song song" }
+      ],
+      "bbox": [1560, 3260, 2240, 4960]
+    },
+    {
+      "id": "pq-apec-center",
+      "number": 4,
+      "name": "Trung tâm Hội nghị và Triển lãm APEC",
+      "shortName": "TT Hội nghị APEC",
+      "category": "venue",
+      "location": "Khu vực Bãi Đất Đỏ, Nam đảo Phú Quốc",
+      "locationPrecision": "base-map",
+      "pin": [1874, 4748],
+      "labelAnchor": "end",
+      "legacyLayerClass": "k-tthn",
+      "keyMetric": { "value": "21.860 tỷ", "label": "157.375 m² xây dựng" },
+      "highlights": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 21.860 tỷ đồng" },
+        { "label": "Diện tích XD", "value": "Khoảng 157.375 m²" },
+        { "label": "Nhà biểu diễn", "value": "Khoảng 4.030 chỗ" }
+      ],
+      "overview": "Tổ hợp công trình phục vụ APEC 2027 tại Phú Quốc có tổng mức đầu tư được giới thiệu khoảng 21.860 tỷ đồng, gồm các hạng mục hội nghị, triển lãm, biểu diễn và phục vụ truyền thông quốc tế. Đây là công trình trọng điểm có quy mô lớn, được định hướng trở thành không gian tổ chức các hoạt động cấp cao, hội nghị đa phương và sự kiện quốc tế.",
+      "role": "Tâm điểm của tổ hợp là Trung tâm Hội nghị và Triển lãm với diện tích xây dựng khoảng 157.375 m², nổi bật với không gian Ballroom không cột rộng khoảng 11.050 m², khu Dinner Show 2.000 chỗ và trung tâm báo chí phục vụ hàng nghìn phóng viên. Bên cạnh đó là Nhà biểu diễn đa năng quy mô khoảng 4.030 chỗ, với kiến trúc lấy cảm hứng từ triết lý phương Đông và các biểu tượng văn hóa Việt Nam.",
+      "specs": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 21.860 tỷ đồng" },
+        { "label": "Trung tâm Hội nghị & Triển lãm", "value": "Khoảng 157.375 m²; 4 tầng nổi và 1 tầng hầm" },
+        { "label": "Ballroom không cột", "value": "Khoảng 11.050 m²; khu Dinner Show 2.000 chỗ" },
+        { "label": "Nhà biểu diễn đa năng", "value": "Khoảng 4.030 chỗ; đường kính khoảng 148 m" },
+        { "label": "Trung tâm báo chí", "value": "Dự kiến phục vụ khoảng 3.000–4.000 phóng viên quốc tế" },
+        { "label": "Không gian hội họp", "value": "Khoảng 30 phòng họp và Ballroom khoảng 3.000 m²" }
+      ],
+      "bbox": [1580, 4440, 2240, 5040]
+    },
+    {
+      "id": "pq-apec-blvd",
+      "number": 5,
+      "name": "Đại lộ APEC",
+      "shortName": "Đại lộ APEC",
+      "category": "transport",
+      "location": "Nam đảo Phú Quốc, nối ĐT.975 với Trung tâm Hội nghị APEC",
+      "locationPrecision": "base-map",
+      "pin": [2125, 4740],
+      "labelAnchor": "start",
+      "legacyLayerClass": "k-dl",
+      "keyMetric": { "value": "59,5%", "label": "Tiến độ · Dài 2,81 km" },
+      "highlights": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 1.817 tỷ đồng" },
+        { "label": "Quy mô tuyến", "value": "Dài ~2,81 km · Rộng 68 m" },
+        { "label": "Tiến độ (05/12/2026)", "value": "59,5%" }
+      ],
+      "overview": "Đại lộ APEC là một trong những công trình giao thông trọng điểm phục vụ Hội nghị APEC 2027, được đầu tư bằng nguồn vốn ngân sách nhà nước. Dự án do Ban Quản lý dự án đầu tư xây dựng – Giao thông tỉnh An Giang làm chủ đầu tư. Tuyến đường xây dựng mới dài khoảng 2,81 km, mặt cắt ngang rộng 68 m, tổng mức đầu tư khoảng 1.817 tỷ đồng, kết nối đường ĐT.975 với khu vực Trung tâm Hội nghị và Triển lãm APEC.",
+      "role": "Bên cạnh chức năng kết nối giao thông, Đại lộ APEC được định hướng trở thành trục cảnh quan đô thị tại khu vực Nam đảo. Hệ thống hạ tầng kỹ thuật, cây xanh và các yếu tố kiến trúc cảnh quan được tích hợp nhằm tạo diện mạo đồng bộ cho khu vực tổ chức sự kiện. Sau APEC 2027, tuyến đường tiếp tục phục vụ kết nối các khu chức năng đô thị, du lịch và dịch vụ.",
+      "specs": [
+        { "label": "Chiều dài", "value": "Khoảng 2,81 km" },
+        { "label": "Mặt cắt ngang", "value": "Khoảng 68 m" },
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 1.817 tỷ đồng (ngân sách nhà nước)" },
+        { "label": "Chủ đầu tư", "value": "Ban Quản lý dự án đầu tư xây dựng – Giao thông tỉnh An Giang" },
+        { "label": "Thời gian thực hiện", "value": "2025–2027" },
+        { "label": "Tiến độ thi công", "value": "59,5% (cập nhật ngày 05/12/2026)" }
+      ],
+      "bbox": [1620, 4470, 2420, 5010]
+    },
+    {
+      "id": "pq-bai-dat-do",
+      "number": 6,
+      "name": "Khu đô thị hỗn hợp Bãi Đất Đỏ",
+      "shortName": "KĐT Bãi Đất Đỏ",
+      "category": "urban-hospitality",
+      "location": "Dọc trục Đại lộ APEC, Bãi Đất Đỏ, Nam đảo Phú Quốc",
+      "locationPrecision": "base-map",
+      "pin": [1955, 4668],
+      "labelAnchor": "start",
+      "legacyLayerClass": "k-bdd",
+      "keyMetric": { "value": "82.000 tỷ", "label": "88,4 ha · ~6.500 phòng" },
+      "highlights": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 82.000 tỷ đồng" },
+        { "label": "Diện tích", "value": "Khoảng 88,4 ha" },
+        { "label": "Quy mô lưu trú", "value": "~15 khách sạn · ~6.500 phòng" }
+      ],
+      "overview": "Khu đô thị hỗn hợp Bãi Đất Đỏ có quy mô khoảng 88,4 ha, tổng mức đầu tư được giới thiệu khoảng 82.000 tỷ đồng, phát triển dọc theo trục Đại lộ APEC. Dự án định hướng hình thành tổ hợp đô thị, lưu trú, thương mại và dịch vụ với các tòa tháp cao tầng, quảng trường và không gian công cộng ven biển.",
+      "role": "Điểm nhấn của dự án là tổ hợp khách sạn cao tầng ven biển với khoảng 15 tòa, gần 6.500 buồng phòng và sự hiện diện của 13 thương hiệu khách sạn thuộc 5 tập đoàn quốc tế. Dự án được kỳ vọng bổ sung năng lực lưu trú cao cấp, đáp ứng nhu cầu của khách quốc tế, khách MICE và các hoạt động phục vụ APEC 2027.",
+      "specs": [
+        { "label": "Nhà phát triển / Đầu tư", "value": "Tập đoàn Sun Group" },
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 82.000 tỷ đồng" },
+        { "label": "Diện tích", "value": "Khoảng 88,4 ha" },
+        { "label": "Quy mô lưu trú", "value": "Khoảng 15 khách sạn, 13 thương hiệu thuộc 5 tập đoàn quốc tế và gần 6.500 buồng phòng" },
+        { "label": "Quy mô công trình", "value": "Các tòa tháp cao tới khoảng 40 tầng" }
+      ],
+      "bbox": [1600, 4440, 2240, 5040]
+    },
+    {
+      "id": "pq-rixos-hon-thom",
+      "number": 7,
+      "name": "Cụm khách sạn Rixos Hòn Thơm",
+      "shortName": "Rixos Hòn Thơm",
+      "category": "urban-hospitality",
+      "location": "Đảo Hòn Thơm, khu vực Nam đảo Phú Quốc (vị trí tương đối)",
+      "locationPrecision": "relative",
+      "pin": [2168, 5741],
+      "labelAnchor": "start",
+      "legacyLayerClass": null,
+      "keyMetric": { "value": "Gần 1.700", "label": "Phòng nghỉ dưỡng · 207 suite" },
+      "highlights": [
+        { "label": "Quy mô lưu trú", "value": "Gần 1.700 phòng" },
+        { "label": "Phòng suite", "value": "207 suite hướng biển" },
+        { "label": "Vận hành", "value": "Rixos Hotels (Accor)" }
+      ],
+      "overview": "Rixos Hòn Thơm Phú Quốc được định vị là khu nghỉ dưỡng cao cấp theo mô hình all-inclusive (nghỉ dưỡng trọn gói), đồng thời là dự án đầu tiên của thương hiệu Rixos tại Việt Nam và châu Á theo thông tin giới thiệu dự án. Công trình là một phần trong hệ sinh thái nghỉ dưỡng, giải trí và trình diễn tại khu vực Nam đảo Phú Quốc.",
+      "role": "Dự án hướng tới phân khúc khách quốc tế cao cấp và khách MICE, góp phần bổ sung năng lực lưu trú và dịch vụ nghỉ dưỡng cho Phú Quốc trong thời gian diễn ra APEC 2027 cũng như giai đoạn phát triển du lịch tiếp theo.",
+      "specs": [
+        { "label": "Đơn vị phát triển", "value": "Tập đoàn Sun Group" },
+        { "label": "Thương hiệu vận hành", "value": "Rixos Hotels (Accor)" },
+        { "label": "Mô hình", "value": "Nghỉ dưỡng trọn gói (all-inclusive) – dự án Rixos đầu tiên tại Việt Nam và châu Á" },
+        { "label": "Quy mô lưu trú", "value": "Gần 1.700 phòng" },
+        { "label": "Phòng suite", "value": "207 phòng suite hướng biển" }
+      ],
+      "bbox": [1740, 5260, 2600, 6160]
+    },
+    {
+      "id": "pq-sca",
+      "number": 8,
+      "name": "Nhà máy Suất ăn Hàng không Phú Quốc (SCA)",
+      "shortName": "Nhà máy Suất ăn SCA",
+      "category": "aviation",
+      "location": "Liền kề Cảng Hàng không Quốc tế Phú Quốc (vị trí tương đối)",
+      "locationPrecision": "relative",
+      "pin": [2115, 3365],
+      "labelAnchor": "start",
+      "legacyLayerClass": "k-air",
+      "keyMetric": { "value": "2.400 tỷ", "label": "GĐ1: 1.800 tỷ · Liền kề sân bay" },
+      "highlights": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 2.400 tỷ đồng" },
+        { "label": "Giai đoạn 1", "value": "Dự kiến 1.800 tỷ đồng" },
+        { "label": "Tiêu chuẩn", "value": "ISO 22000 · QSAI · ISO 45001" }
+      ],
+      "overview": "Nhà máy Suất ăn Hàng không Phú Quốc (SCA) được đầu tư theo định hướng trở thành cơ sở sản xuất suất ăn hàng không hiện đại, đáp ứng nhu cầu khai thác của Cảng Hàng không Quốc tế Phú Quốc trong dài hạn, đồng thời mở rộng năng lực cung ứng cho các lĩnh vực dịch vụ thực phẩm phi hàng không.",
+      "role": "Dự án được bố trí liền kề cảng hàng không, kết nối trực tiếp với sân đỗ máy bay bằng tuyến đường chuyên dụng khép kín, đáp ứng yêu cầu về an ninh hàng không. Nhà máy định hướng áp dụng các hệ thống quản lý an toàn thực phẩm, chất lượng và an toàn sức khỏe nghề nghiệp theo tiêu chuẩn quốc tế.",
+      "specs": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 2.400 tỷ đồng; giai đoạn 1 dự kiến đầu tư 1.800 tỷ đồng" },
+        { "label": "Vị trí và kết nối", "value": "Liền kề Cảng Hàng không Quốc tế Phú Quốc, kết nối sân đỗ máy bay bằng tuyến đường chuyên dụng khép kín" },
+        { "label": "Chứng chỉ / Hệ thống quản lý", "value": "ISO 22000:2018; QSAI; ISO 45001:2018" }
+      ],
+      "bbox": [1680, 3080, 2460, 3620]
+    },
+    {
+      "id": "pq-soc",
+      "number": 9,
+      "name": "Trung tâm Giám sát, Điều hành thông minh SOC Phú Quốc",
+      "shortName": "Trung tâm SOC Phú Quốc",
+      "category": "digital-water",
+      "location": "Khu vực trung tâm Dương Đông – Đặc khu Phú Quốc (vị trí tương đối)",
+      "locationPrecision": "relative",
+      "pin": [1595, 2875],
+      "labelAnchor": "end",
+      "legacyLayerClass": null,
+      "keyMetric": { "value": "86%", "label": "Tiến độ · ~500 tỷ đồng" },
+      "highlights": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 500 tỷ đồng" },
+        { "label": "Tiến độ (05/12/2026)", "value": "86%" },
+        { "label": "Mục tiêu hoàn thành", "value": "31/12/2026" }
+      ],
+      "overview": "Dự án Trung tâm Giám sát, Điều hành thông minh (SOC/IOC) Phú Quốc được triển khai nhằm xây dựng nền tảng quản trị đô thị tập trung, ứng dụng công nghệ số trong giám sát và điều hành các lĩnh vực kinh tế – xã hội. Dự án có tổng mức đầu tư khoảng 500 tỷ đồng, với các hạng mục chính gồm trung tâm dữ liệu, trung tâm giám sát, hệ thống camera và thiết bị quan trắc, tạo nền tảng tích hợp dữ liệu từ nhiều lĩnh vực quản lý trên địa bàn đặc khu.",
+      "role": "Hệ thống hướng tới khả năng giám sát an ninh, giao thông, môi trường và hoạt động kinh tế – xã hội; tích hợp dữ liệu về quản lý rừng, trật tự đô thị và hoạt động tàu thuyền; đồng thời hỗ trợ tổng hợp báo cáo, phát cảnh báo và cung cấp thông tin phục vụ công tác chỉ đạo, điều hành. Đây là hạ tầng số có ý nghĩa đối với công tác quản lý, bảo đảm an ninh, an toàn trong APEC 2027 và định hướng phát triển Phú Quốc thành đô thị thông minh.",
+      "specs": [
+        { "label": "Tổng mức đầu tư", "value": "Khoảng 500 tỷ đồng" },
+        { "label": "Đơn vị triển khai", "value": "Sở Khoa học và Công nghệ tỉnh An Giang phối hợp với UBND Đặc khu Phú Quốc" },
+        { "label": "Hạ tầng chính", "value": "Trung tâm dữ liệu, trung tâm giám sát, hệ thống camera và thiết bị quan trắc" },
+        { "label": "Lĩnh vực giám sát", "value": "An ninh, giao thông, môi trường và kinh tế – xã hội" },
+        { "label": "Tiến độ dự án", "value": "86% (cập nhật ngày 05/12/2026)" },
+        { "label": "Mục tiêu hoàn thành", "value": "31/12/2026" }
+      ],
+      "bbox": [1120, 2460, 2100, 3260]
+    },
+    {
+      "id": "pq-cua-can-lake",
+      "number": 10,
+      "name": "Hồ nước Cửa Cạn",
+      "shortName": "Hồ nước Cửa Cạn",
+      "category": "digital-water",
+      "location": "Khu vực Cửa Cạn, phía Bắc Phú Quốc (vị trí tương đối)",
+      "locationPrecision": "relative",
+      "pin": [1480, 2020],
+      "labelAnchor": "start",
+      "legacyLayerClass": null,
+      "keyMetric": { "value": "7,5 triệu m³", "label": "49.500 m³/ngày · 1.316 tỷ" },
+      "highlights": [
+        { "label": "Dung tích thiết kế", "value": "Khoảng 7,5 triệu m³" },
+        { "label": "Cấp nước", "value": "49.500 m³/ngày đêm" },
+        { "label": "Hoàn thành dự kiến", "value": "Trước 30/6/2027" }
+      ],
+      "overview": "Hồ nước Cửa Cạn là công trình thủy lợi và cấp nước ngọt quy mô lớn tại khu vực phía Bắc Phú Quốc, được đầu tư nhằm tăng cường khả năng dự trữ và bảo đảm an ninh nguồn nước cho đặc khu. Theo phương án điều chỉnh được nêu trong tài liệu, hồ có dung tích thiết kế khoảng 7,5 triệu m³, khả năng cấp nước khoảng 49.500 m³/ngày đêm và tổng mức đầu tư khoảng 1.316 tỷ đồng.",
+      "role": "Khi đưa vào khai thác, công trình góp phần chủ động tích trữ nguồn nước mặt, giảm áp lực lên các nguồn nước hiện hữu và nâng cao khả năng cấp nước trong mùa khô. Kết hợp với nhà máy xử lý nước và hệ thống đường ống truyền tải, hồ sẽ bổ sung nguồn nước phục vụ sinh hoạt, sản xuất, dịch vụ và du lịch, tạo nền tảng hạ tầng thiết yếu cho Phú Quốc trước và sau APEC 2027.",
+      "specs": [
+        { "label": "Dung tích hồ", "value": "Khoảng 7,5 triệu m³" },
+        { "label": "Khả năng cấp nước", "value": "Khoảng 49.500 m³/ngày đêm" },
+        { "label": "Tổng mức đầu tư điều chỉnh", "value": "Khoảng 1.316 tỷ đồng" },
+        { "label": "Vị trí", "value": "Khu vực Cửa Cạn, phía Bắc Phú Quốc" },
+        { "label": "Tính chất đầu tư", "value": "Công trình thủy lợi và cấp nước" },
+        { "label": "Thời gian dự kiến hoàn thành", "value": "Trước ngày 30/6/2027" }
+      ],
+      "bbox": [920, 1520, 2060, 2480]
+    },
+    {
+      "id": "pq-duong-dong-2",
+      "number": 11,
+      "name": "Hồ nước Dương Đông 2",
+      "shortName": "Hồ nước Dương Đông 2",
+      "category": "digital-water",
+      "location": "Khu vực Dương Đông 2, trung tâm đảo Phú Quốc (vị trí tương đối)",
+      "locationPrecision": "relative",
+      "pin": [1930, 2730],
+      "labelAnchor": "start",
+      "legacyLayerClass": null,
+      "keyMetric": { "value": "4,7 triệu m³", "label": "36.500 m³/ngày · 3.537 tỷ" },
+      "highlights": [
+        { "label": "Dung tích thiết kế", "value": "Khoảng 4,7 triệu m³" },
+        { "label": "Cấp nước", "value": "36.500 m³/ngày đêm" },
+        { "label": "Hoàn thành dự kiến", "value": "Trước 30/6/2027" }
+      ],
+      "overview": "Hồ nước Dương Đông 2 là công trình hạ tầng thủy lợi được triển khai nhằm tăng cường năng lực dự trữ và bảo đảm nguồn nước ngọt cho Phú Quốc. Theo phương án điều chỉnh được nêu trong tài liệu, công trình có dung tích thiết kế khoảng 4,7 triệu m³, khả năng cấp nước khoảng 36.500 m³/ngày đêm và tổng mức đầu tư dự kiến khoảng 3.537 tỷ đồng, bổ sung nguồn nước cho khu vực trung tâm đảo và các khu vực phát triển đô thị, du lịch.",
+      "role": "Khi đưa vào khai thác, hồ Dương Đông 2 cùng với hồ Cửa Cạn sẽ góp phần hình thành hệ thống dự trữ nguồn nước mặt quy mô lớn, nâng cao khả năng chủ động cấp nước trước nhu cầu gia tăng từ dân cư, du lịch và dịch vụ. Công trình có ý nghĩa lâu dài đối với an ninh nguồn nước và định hướng phát triển Phú Quốc thành trung tâm du lịch, dịch vụ quốc tế theo hướng bền vững.",
+      "specs": [
+        { "label": "Dung tích hồ", "value": "Khoảng 4,7 triệu m³" },
+        { "label": "Khả năng cấp nước", "value": "Khoảng 36.500 m³/ngày đêm" },
+        { "label": "Tổng mức đầu tư điều chỉnh", "value": "Khoảng 3.537 tỷ đồng" },
+        { "label": "Vị trí", "value": "Khu vực Dương Đông 2, Phú Quốc" },
+        { "label": "Tính chất đầu tư", "value": "Công trình thủy lợi và cấp nước" },
+        { "label": "Thời gian dự kiến hoàn thành", "value": "Trước ngày 30/6/2027" }
+      ],
+      "bbox": [1380, 2320, 2480, 3160]
+    }
+  ]
+}

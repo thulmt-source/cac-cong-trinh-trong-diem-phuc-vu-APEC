@@ -1,0 +1,201 @@
+{
+  "type": "FeatureCollection",
+  "name": "phu_quoc_apec_2027_projects",
+  "properties": {
+    "coordinateSystem": "SVG-2D-Local-PhuQuoc-3287x6791",
+    "viewBox": [0, 0, 3287, 6791],
+    "note": "Bao gồm hình học vector gốc của 6 dự án trên bản đồ Phú Quốc và tọa độ pin tương đối cho 5 công trình bổ sung theo khu vực địa lý thực tế trên sơ đồ."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pq-airport",
+      "properties": {
+        "projectId": "pq-airport",
+        "geometryKind": "polygon",
+        "locationPrecision": "base-map",
+        "anchor": [1915, 3335]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [1878, 3403], [1901, 3405], [1902, 3419], [1925, 3422], [1926, 3419],
+          [1969, 3423], [1971, 3412], [2039, 3419], [2040, 3408], [2071, 3412],
+          [2088, 3385], [2096, 3388], [2107, 3370], [2135, 3373], [2137, 3358],
+          [2115, 3355], [2125, 3335], [2140, 3337], [2141, 3324], [2131, 3323],
+          [2148, 3287], [2007, 3245], [1954, 3208], [1937, 3215], [1932, 3222],
+          [1907, 3220], [1875, 3228], [1848, 3252], [1743, 3265], [1731, 3268],
+          [1713, 3284], [1694, 3277], [1670, 3300], [1635, 3298], [1636, 3318],
+          [1682, 3327], [1679, 3356], [1828, 3371], [1827, 3381], [1880, 3386],
+          [1878, 3403]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-lrt",
+      "properties": {
+        "projectId": "pq-lrt",
+        "geometryKind": "polyline",
+        "locationPrecision": "base-map",
+        "anchor": [1870, 3860]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [1945, 3479], [1921, 3469], [1885, 3447], [1813, 3387], [1796, 3377],
+          [1778, 3372], [1758, 3374], [1725, 3388], [1724, 3393], [1739, 3509],
+          [1756, 3613], [1767, 3629], [1813, 3664], [1824, 3678], [1855, 3798],
+          [1863, 3812], [1883, 3834], [1890, 3848], [1927, 4027], [1925, 4047],
+          [1905, 4095], [1903, 4111], [1921, 4202], [1928, 4217], [1981, 4288],
+          [2045, 4361], [2051, 4377], [2052, 4395], [2043, 4423], [2036, 4453],
+          [2037, 4692], [2041, 4712], [2089, 4797], [2045, 4834], [2018, 4836],
+          [1884, 4742]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-dt975",
+      "properties": {
+        "projectId": "pq-dt975",
+        "geometryKind": "polyline",
+        "locationPrecision": "base-map",
+        "anchor": [1980, 4276]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [1945, 3479], [1921, 3469], [1885, 3447], [1813, 3387], [1796, 3377],
+          [1778, 3372], [1758, 3374], [1725, 3388], [1724, 3393], [1739, 3509],
+          [1756, 3613], [1767, 3629], [1813, 3664], [1824, 3678], [1855, 3798],
+          [1863, 3812], [1883, 3834], [1890, 3848], [1927, 4027], [1925, 4047],
+          [1905, 4095], [1903, 4111], [1921, 4202], [1928, 4217], [1981, 4288],
+          [2045, 4361], [2051, 4377], [2052, 4395], [2043, 4423], [2036, 4453],
+          [2037, 4692], [2041, 4712], [2089, 4797], [2045, 4834], [2018, 4836],
+          [1884, 4742]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-apec-center",
+      "properties": {
+        "projectId": "pq-apec-center",
+        "geometryKind": "polygon",
+        "locationPrecision": "base-map",
+        "anchor": [1874, 4748]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [1864, 4724], [1904, 4724], [1904, 4760], [1864, 4760], [1864, 4724]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-apec-blvd",
+      "properties": {
+        "projectId": "pq-apec-blvd",
+        "geometryKind": "polyline",
+        "locationPrecision": "base-map",
+        "anchor": [2125, 4740]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [1884, 4742],
+          [2165, 4738]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-bai-dat-do",
+      "properties": {
+        "projectId": "pq-bai-dat-do",
+        "geometryKind": "polygon",
+        "locationPrecision": "base-map",
+        "anchor": [1955, 4668]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [1961, 4670], [1879, 4670], [1838, 4714], [1846, 4781],
+          [1901, 4815], [1972, 4803], [1961, 4670]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-rixos-hon-thom",
+      "properties": {
+        "projectId": "pq-rixos-hon-thom",
+        "geometryKind": "point",
+        "locationPrecision": "relative",
+        "anchor": [2168, 5741]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2168, 5741]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-sca",
+      "properties": {
+        "projectId": "pq-sca",
+        "geometryKind": "point",
+        "locationPrecision": "relative",
+        "anchor": [2115, 3365]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2115, 3365]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-soc",
+      "properties": {
+        "projectId": "pq-soc",
+        "geometryKind": "point",
+        "locationPrecision": "relative",
+        "anchor": [1595, 2875]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1595, 2875]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-cua-can-lake",
+      "properties": {
+        "projectId": "pq-cua-can-lake",
+        "geometryKind": "point",
+        "locationPrecision": "relative",
+        "anchor": [1480, 2020]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1480, 2020]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pq-duong-dong-2",
+      "properties": {
+        "projectId": "pq-duong-dong-2",
+        "geometryKind": "point",
+        "locationPrecision": "relative",
+        "anchor": [1930, 2730]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1930, 2730]
+      }
+    }
+  ]
+}
